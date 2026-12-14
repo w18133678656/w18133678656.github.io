@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HealthPet Buddy — Apple Watch에서 사는 가상 펫</title>
+<meta name="description" content="걸음, 수면, HRV로 자라는 픽셀 펫을 Apple Watch에서 만나보세요. 14마리 펫, 5단계, 원정, 위젯. 1회 구매, 구독 없음.">
+<meta name="keywords" content="애플워치 가상펫, 워치 펫 앱, 걸음수 펫, 건강 앱 애플워치, 픽셀 펫, HealthKit, 애플워치 다마고치">
+<link rel="canonical" href="https://w18133678656.github.io/ko/">
+<link rel="alternate" hreflang="en" href="https://w18133678656.github.io/">
+<link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/">
+<link rel="alternate" hreflang="de" href="https://w18133678656.github.io/de/">
+<link rel="alternate" hreflang="fr" href="https://w18133678656.github.io/fr/">
+<link rel="alternate" hreflang="ko" href="https://w18133678656.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://w18133678656.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HealthPet Buddy">
+<meta property="og:title" content="HealthPet Buddy — Apple Watch에서 사는 가상 펫">
+<meta property="og:description" content="걸음, 수면, HRV로 자라는 픽셀 펫. 14마리 펫, 5단계, 원정과 위젯. 구독 없음.">
+<meta property="og:image" content="https://w18133678656.github.io/assets/og-en.jpg">
+<meta property="og:url" content="https://w18133678656.github.io/ko/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HealthPet Buddy — Apple Watch에서 사는 가상 펫">
+<meta name="twitter:description" content="걸음, 수면, HRV로 자라는 픽셀 펫. 14마리 펫, 5단계, 원정과 위젯. 구독 없음.">
+<meta name="twitter:image" content="https://w18133678656.github.io/assets/og-en.jpg">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "HealthPet Buddy",
+  "operatingSystem": "watchOS 9.0 or later, iOS 16.0 or later",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "Virtual Pet",
+  "url": "https://w18133678656.github.io/ko/",
+  "downloadUrl": "https://apps.apple.com/app/id6790613423",
+  "image": "https://w18133678656.github.io/assets/icon.png",
+  "description": "걸음 수, 운동, 수면, 심박수, HRV로 자라는 Apple Watch용 픽셀 가상 펫.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Yao Wang" },
+  "featureList": [
+    "14 pets and 5 growth stages",
+    "Grows from HealthKit steps, workouts, sleep, heart rate and HRV",
+    "2-4 day expeditions with daily health goals",
+    "Home Screen and Lock Screen widgets",
+    "One friend and a shared co-created planet",
+    "One-time unlock, no subscription"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need an Apple Watch to use HealthPet Buddy?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네. 펫은 Apple Watch에서 삽니다. iPhone 앱은 상태를 미러링하고 홈·잠금 화면 위젯을 제공합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a subscription?",
+      "acceptedAnswer": { "@type": "Answer", "text": "없습니다. HealthPet Buddy는 무료로 시작하고, 1회 구매로 14마리 펫과 5단계를 모두 엽니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does HealthPet Buddy require an account?",
+      "acceptedAnswer": { "@type": "Answer", "text": "계정은 필요 없습니다. 원하면 iCloud로 펫을 백업할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "What health data does it read?",
+      "acceptedAnswer": { "@type": "Answer", "text": "허용하면 Apple HealthKit에서 걸음 수, 운동, 수면, 심박수, HRV를 읽습니다. 데이터는 펫을 키우는 데만 사용됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the app track me or show ads?",
+      "acceptedAnswer": { "@type": "Answer", "text": "없습니다. 광고도, 제3자 추적 SDK도 없습니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../">
+      <img src="../assets/icon.png" alt="HealthPet Buddy app icon" width="34" height="34">
+      <span>HealthPet Buddy</span>
+    </a>
+    <nav class="nav" aria-label="사용 방법">
+      <a href="#how">사용 방법</a>
+      <a href="#pets">펫</a>
+      <a href="#screens">스크린샷</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang" href="../" hreflang="en" lang="en">EN</a> <a class="lang" href="../ja/" hreflang="ja" lang="ja">日本語</a> <a class="lang" href="../fr/" hreflang="fr" lang="fr">FR</a> <a class="lang" href="../ko/" hreflang="ko" lang="ko">한국어</a>
+      <a class="btn btn-dark btn-small" href="https://apps.apple.com/app/id6790613423">App Store</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="container hero" id="how">
+    <div class="hero-copy">
+      <p class="kicker">APPLE WATCH · WATCHOS</p>
+      <h1>당신의 걸음이 펫을 키웁니다.</h1>
+      <p class="lede">HealthPet Buddy는 Apple Watch에서 사는 픽셀 펫입니다. 이미 기록 중인 건강 데이터로 자랍니다. 걷고, 잘 자고, 펫이 변하는 모습을 지켜보세요.</p>
+      <div class="cta-row">
+        <a class="btn btn-dark" href="https://apps.apple.com/app/id6790613423">App Store에서 다운로드</a>
+        <a class="btn btn-ghost" href="#pets">펫 만나기</a>
+      </div>
+      <ul class="chips">
+        <li>14마리 펫</li>
+        <li>5단계</li>
+        <li>구독 없음</li>
+        <li>HealthKit</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <img src="../assets/hero-en.jpg" alt="여우 펫과 성장 바가 보이는 Apple Watch의 HealthPet Buddy">
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container">
+      <div class="section-head">
+        <h2>당신의 하루를 읽는 펫.</h2>
+        <p>수동 기록은 필요 없습니다. 시계가 이미 알고, 펫이 반응합니다.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico">👟</div>
+          <h3>걸음 수 &amp; 운동</h3>
+          <p>걷기와 운동이 펫을 키웁니다. 오늘 목표를 달성하면 조금 더 빨리 자랍니다.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🌙</div>
+          <h3>수면</h3>
+          <p>잘 잔 날에는 펫이 신나게 깨어납니다. 짧게 잔 날에는 당신처럼 피곤해 보입니다.</p>
+        </article>
+        <article class="card">
+          <div class="ico">💓</div>
+          <h3>심박수 &amp; HRV</h3>
+          <p>회복 상태에 따라 펫이 차분함, 스트레스, 피로, 흥분 상태를 오갑니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="container split" id="pets">
+    <div class="copy">
+      <h2>14마리 펫, 5단계.</h2>
+      <p>픽셀 알에서 시작하세요. 걷고 먹이고 돌보면 부화해서 아기에서 청소년까지 자랍니다. 펫마다 좋아하는 음식도 있습니다.</p>
+      <ul class="checklist">
+        <li>토끼, 여우, 개구리, 앵무새, 사슴, 호랑이 등</li>
+        <li>알 → 부화 → 아기 → 성장 → 청소년</li>
+        <li>펫마다 좋아하는 음식 3가지</li>
+      </ul>
+    </div>
+    <div class="art"><img src="../assets/en/feature-02.jpg" alt="알에서 청소년까지 다섯 단계 성장 타임라인" loading="lazy"></div>
+  </section>
+
+  <section class="band-mint">
+    <div class="container split reverse">
+      <div class="copy">
+        <h2>2~4일 원정.</h2>
+        <p>펫이 짧은 여행을 떠납니다. 매일 걸음 수, 운동, 수면 목표를 달성해야 여행이 이어집니다. 돌아오면 새 픽셀 장면이 열립니다.</p>
+        <ul class="checklist">
+          <li>타이머가 아닌 매일의 건강 목표</li>
+          <li>편지, 사진, 기념품</li>
+          <li>완료한 여행마다 새로운 장면</li>
+        </ul>
+      </div>
+      <div class="art"><img src="../assets/en/feature-04.jpg" alt="일일 목표와 픽셀 장면이 보이는 원정 화면" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="container split">
+    <div class="copy">
+      <h2>순위표 대신 친구.</h2>
+      <p>6자리 코드로 친구 한 명과 연결하세요. 성장을 비교하고, 쪽지를 보내고, 서로의 펫에게 먹이를 주고, 함께 행성을 꾸밉니다.</p>
+      <ul class="checklist">
+        <li>친구 한 명, 공개 순위 없음</li>
+        <li>서로 먹이 주고 메시지 보내기</li>
+        <li>함께 픽셀 행성 만들기</li>
+      </ul>
+    </div>
+    <div class="art"><img src="../assets/en/feature-06.jpg" alt="두 펫과 메시지가 보이는 친구 화면" loading="lazy"></div>
+  </section>
+
+  <section class="band">
+    <div class="container split reverse">
+      <div class="copy">
+        <h2>한눈에 보는 위젯.</h2>
+        <p>홈 화면과 잠금 화면에 펫을 두세요. 앱을 열지 않고 상태, 성장, 오늘의 걸음 수를 확인합니다.</p>
+        <ul class="checklist">
+          <li>홈 화면 소형·중형 위젯</li>
+          <li>잠금 화면 원형·직사각형 위젯</li>
+          <li>다양한 스타일</li>
+        </ul>
+      </div>
+      <div class="art"><img src="../assets/en/feature-07.jpg" alt="홈 화면과 잠금 화면 위젯" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="section-head">
+      <h2>프라이버시 중심 설계.</h2>
+      <p>단순한 약속: 당신의 건강 데이터는 펫을 키울 뿐, 다른 데 쓰이지 않습니다.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><h3>계정 없음</h3><p>앱을 열면 바로 시작. iCloud 백업은 선택 사항입니다.</p></article>
+      <article class="card"><h3>광고 없음</h3><p>배너도, 전면 광고도, 광고 SDK도 없습니다.</p></article>
+      <article class="card"><h3>제3자 추적 없음</h3><p>분석 SDK도, 데이터 브로커도 없습니다.</p></article>
+      <article class="card"><h3>1회 구매</h3><p>구독 없음. 한 번 결제로 모든 펫과 단계를 엽니다.</p></article>
+      <article class="card"><h3>HealthKit만 사용</h3><p>걸음 수, 운동, 수면, 심박수, HRV를 펫 성장에만 사용합니다.</p></article>
+      <article class="card"><h3>Apple Watch 필요</h3><p>펫은 손목에서 삽니다. iPhone 앱은 이를 미러링합니다.</p></article>
+    </div>
+  </section>
+
+  <section class="container" id="screens">
+    <div class="section-head">
+      <h2>손목에서 확인하세요.</h2>
+      <p>성장, 먹이, 원정, 건강 상태, 친구, 위젯, 업적까지 아홉 장면.</p>
+    </div>
+    <div class="gallery" aria-label="앱 스크린샷">
+      <div class="shot"><img src="../assets/en/01.jpg" alt="여우 펫과 걸음 진행률이 보이는 워치 홈 화면" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/feature-02.jpg" alt="다섯 단계 성장 타임라인" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/03.jpg" alt="먹이 가이드와 워치 급식 화면" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/feature-04.jpg" alt="일일 목표가 있는 워치 원정 화면" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/05.jpg" alt="심박수, HRV, 수면으로 본 건강 상태" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/feature-06.jpg" alt="두 펫이 보이는 워치 친구 화면" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/feature-07.jpg" alt="홈 화면과 워치의 위젯" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/08.jpg" alt="장식이 있는 3D 행성" loading="lazy"></div>
+      <div class="shot"><img src="../assets/en/09.jpg" alt="공유 가능한 픽셀 업적 카드" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="container faq" id="faq">
+    <div class="section-head"><h2>질문.</h2></div>
+    <details open>
+      <summary>Apple Watch가 필요한가요?</summary>
+      <p>네. 펫은 Apple Watch에서 삽니다. iPhone 앱은 상태를 미러링하고 홈·잠금 화면 위젯을 제공합니다.</p>
+    </details>
+    <details>
+      <summary>구독이 있나요?</summary>
+      <p>없습니다. HealthPet Buddy는 무료로 시작하고, 1회 구매로 14마리 펫과 5단계를 모두 엽니다.</p>
+    </details>
+    <details>
+      <summary>계정이 필요한가요?</summary>
+      <p>계정은 필요 없습니다. 원하면 iCloud로 펫을 백업할 수 있습니다.</p>
+    </details>
+    <details>
+      <summary>어떤 건강 데이터를 읽나요?</summary>
+      <p>허용하면 Apple HealthKit에서 걸음 수, 운동, 수면, 심박수, HRV를 읽습니다. 데이터는 펫을 키우는 데만 사용됩니다.</p>
+    </details>
+    <details>
+      <summary>추적이나 광고가 있나요?</summary>
+      <p>없습니다. 광고도, 제3자 추적 SDK도 없습니다.</p>
+    </details>
+  </section>
+
+  <div class="container">
+    <div class="cta-band">
+      <h2>시계는 이미 당신의 하루를 알고 있습니다.</h2>
+      <p>작은 픽셀 펫이 그 하루로 자라게 하세요.</p>
+      <a class="btn btn-dark" href="https://apps.apple.com/app/id6790613423">App Store에서 다운로드</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="brand">
+      <img src="../assets/icon.png" alt="" width="30" height="30">
+      <span>HealthPet Buddy</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://apps.apple.com/app/id6790613423">App Store</a>
+      <a href="../guides/best-apple-watch-virtual-pet-apps/">최고의 워치 펫 앱</a>
+      <a href="https://github.com/w18133678656/healthpet-buddy-support">Support</a>
+      <a href="https://github.com/w18133678656/healthpet-buddy-support">Privacy</a>
+      <a href="../" hreflang="en" lang="en">English</a>
+      <a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="../fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="../ko/" hreflang="ko" lang="ko">한국어</a>
+    </div>
+    <p class="copyright">© 2026 HealthPet Buddy. 1인 개발자가 만들었습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -5,6 +5,9 @@
     <loc>https://w18133678656.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://w18133678656.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://w18133678656.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://w18133678656.github.io/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://w18133678656.github.io/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -13,6 +16,42 @@
     <loc>https://w18133678656.github.io/ja/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://w18133678656.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://w18133678656.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://w18133678656.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://w18133678656.github.io/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://w18133678656.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://w18133678656.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://w18133678656.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://w18133678656.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://w18133678656.github.io/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://w18133678656.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://w18133678656.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://w18133678656.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://w18133678656.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://w18133678656.github.io/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://w18133678656.github.io/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://w18133678656.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://w18133678656.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://w18133678656.github.io/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://w18133678656.github.io/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
