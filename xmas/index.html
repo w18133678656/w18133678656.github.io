@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#05070f" />
+<meta name="description" content="A Christmas Wish — light up the floating glass balls and bring the tree back to life." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305070f'/%3E%3Cpath d='M16 5l2.7 7.3H26l-6 4.5 2.3 7.2-6.3-4.6-6.3 4.6L12 16.8 6 12.3h7.3z' fill='%23f3d18a'/%3E%3C/svg%3E" />
+<title>A Christmas Wish · HealthPet Buddy</title>
+<link rel="stylesheet" href="./styles.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.js"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="aurora" class="aurora" aria-hidden="true"></div>
+<div id="flash" class="flash" aria-hidden="true"></div>
+
+<!-- loading -->
+<div id="loading" class="loader">
+  <div class="loader-star" aria-hidden="true">✦</div>
+  <div class="loader-text" data-i18n="loader">Lighting the night</div>
+</div>
+
+<!-- title -->
+<div id="title" class="screen">
+  <div class="title-inner">
+    <div class="overline">A NIGHT OF WONDER</div>
+    <div class="title-cn" data-i18n="titleCn">圣诞星愿</div>
+    <h1 class="title-en" data-i18n="titleEn">A Christmas Wish</h1>
+    <p class="lede">
+      <span data-i18n="lede1">Fourteen lost little pets wait by the tree.</span><br />
+      <span data-i18n="lede2">Light every ball and let the tree shine again.</span>
+    </p>
+    <button id="startBtn" class="btn-primary" type="button">
+      <span data-i18n="start">Start decorating</span>
+      <small data-i18n="startSmall">CLICK TO BEGIN</small>
+    </button>
+    <div class="feature-row" aria-hidden="true">
+      <span><b>✦</b> <i data-i18n="pill1">Golden · 2× points</i></span>
+      <span><b>❄</b> <i data-i18n="pill2">Frost: tap twice</i></span>
+      <span><b>✧</b> <i data-i18n="pill3">5 wishes · slow-mo</i></span>
+    </div>
+    <div class="meta-row">
+      <span data-i18n="inputHint">Click or tap</span>
+      <span class="dot-sep">·</span>
+      <span id="bestTitle">Best —</span>
+    </div>
+  </div>
+</div>
+
+<!-- hud -->
+<div id="hud" class="hud hidden" aria-live="polite">
+  <div class="hud-top">
+    <div class="hud-left">
+      <div class="stat-label">SCORE</div>
+      <div class="score-row">
+        <span id="score">0</span>
+        <span id="combo" class="combo hidden">×1</span>
+      </div>
+    </div>
+
+    <div class="hud-center">
+      <div id="timer" class="timer">1:30</div>
+      <div class="timer-track"><i id="timerFill"></i></div>
+    </div>
+
+    <div class="hud-right">
+      <div class="pets-count">
+        <span class="stat-label" data-i18n="hudPets">Pets</span>
+        <span id="petsCount">0</span><span class="slash">/14</span>
+      </div>
+      <div id="dots" class="dots" aria-hidden="true"></div>
+      <button id="muteBtn" class="icon-btn" type="button" data-i18n-aria="muteAria" aria-label="Toggle sound">
+        <svg class="ico-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.8H3v6.4h3.5L11 19V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.2 6a8.5 8.5 0 0 1 0 12"/></svg>
+        <svg class="ico-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 8.8H3v6.4h3.5L11 19V5Z"/><path d="m16 9.5 5 5"/><path d="m21 9.5-5 5"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="hint" class="hint" data-i18n="hintFirst">Tap a glass ball to hang a pet</div>
+
+  <button id="wishBtn" class="wish-btn" type="button" data-i18n-aria="wishAria" aria-label="Release the aurora">
+    <span class="wish-pips" id="wishPips" aria-hidden="true"></span>
+    <span class="wish-glyph" aria-hidden="true">✦</span>
+    <span class="wish-label" id="wishLabel">0/5</span>
+  </button>
+
+  <div id="milestone" class="milestone" aria-live="polite"></div>
+  <div id="floatLayer" class="float-layer" aria-hidden="true"></div>
+</div>
+
+<!-- page-level status toast (also visible over the end screen) -->
+<div id="toast" class="toast" role="status"></div>
+
+<!-- end -->
+<div id="end" class="screen hidden">
+  <div class="end-card">
+    <div class="overline" id="endOverline">THE TREE IS LIT</div>
+    <h2 id="endTitle">All fourteen, home.</h2>
+    <p id="endSub" class="end-sub">They're all back on the tree, and starlight settles on the snow.</p>
+    <div id="endStars" class="end-stars" role="img" data-i18n-aria="ratingAria" aria-label="Rating"><span>★</span><span>★</span><span>★</span></div>
+    <div class="stats">
+      <div class="stat"><span id="endScore">0</span><small data-i18n="statsScore">SCORE</small></div>
+      <div class="stat"><span id="endPets">0</span><small data-i18n="statsPets">PETS</small></div>
+      <div class="stat"><span id="endCombo">×1</span><small data-i18n="statsCombo">COMBO</small></div>
+    </div>
+    <div class="best-line" id="bestLine"></div>
+    <p class="end-bridge" data-i18n="bridge">Same pets as in HealthPet Buddy — grown by steps, sleep, HRV.</p>
+    <a id="appCta" class="btn-primary end-cta" href="https://apps.apple.com/app/id6790613423?ct=xmas-game" target="_blank" rel="noopener">
+      <span data-i18n="cta">Get HealthPet Buddy</span>
+      <small data-i18n="ctaSmall">Free to start · One-time unlock</small>
+    </a>
+    <div class="end-secondary">
+      <button id="restartBtn" class="btn-secondary" type="button">
+        <span data-i18n="playAgain">Play again</span>
+        <small data-i18n="playAgainSmall">PLAY AGAIN</small>
+      </button>
+      <button id="shareBtn" class="btn-secondary" type="button">
+        <span data-i18n="share">Share result</span>
+      </button>
+    </div>
+    <div class="brand-row">
+      <span class="brand-star" aria-hidden="true">✦</span>
+      <span class="brand-name">HealthPet Buddy</span>
+      <a class="appstore-badge" href="https://apps.apple.com/app/id6790613423?ct=xmas-game" target="_blank" rel="noopener" aria-label="Download HealthPet Buddy on the App Store">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M16.6 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.6-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.8-.8-1.4 0-2.8.9-3.5 2.2-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7s1.7.7 2.8.7c1.2 0 1.9-1 2.6-2.1.8-1.2 1.1-2.3 1.2-2.4-.1 0-2.5-1-2.5-3.6ZM14.6 6.6c.6-.7 1-1.7.9-2.7-.9.1-2 .6-2.6 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 2-.5 2.6-1.2Z"/></svg>
+        <span class="appstore-text"><small>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- language switch -->
+<div class="lang-switch" role="group" data-i18n-aria="langAria" aria-label="Switch language">
+  <button type="button" data-lang="en" aria-pressed="true">EN</button>
+  <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+</div>
+
+<!-- fatal fallback (load failure / WebGL context lost) -->
+<div id="fatal" class="fatal hidden" role="alert">
+  <div class="fatal-card">
+    <p class="fatal-prefix" data-i18n="loadError">The scene couldn't load:</p>
+    <pre id="fatalDetail" class="fatal-detail"></pre>
+    <button id="fatalRestart" class="btn-secondary" type="button">
+      <span data-i18n="playAgain">Play again</span>
+      <small data-i18n="playAgainSmall">PLAY AGAIN</small>
+    </button>
+  </div>
+</div>
+
+<noscript><div class="noscript">Please enable JavaScript to see this Christmas scene.</div></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
