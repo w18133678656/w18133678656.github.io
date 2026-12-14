@@ -59,6 +59,14 @@
   <url>
     <loc>https://w18133678656.github.io/guides/best-apple-watch-virtual-pet-apps/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/guides/best-apple-watch-virtual-pet-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/guides/best-apple-watch-virtual-pet-apps/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://w18133678656.github.io/ja/guides/best-apple-watch-virtual-pet-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://w18133678656.github.io/guides/best-apple-watch-virtual-pet-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://w18133678656.github.io/ja/guides/best-apple-watch-virtual-pet-apps/"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
