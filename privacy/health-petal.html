@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HealthPetal 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2937; --muted:#6b7280; --bg:#ffffff; --card:#f7f9f7; --line:#e5e7eb; --accent:#3f8f5b; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e5e7eb; --muted:#9ca3af; --bg:#111827; --card:#1f2937; --line:#374151; --accent:#86efac; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; line-height:1.75; }
+  main { max-width:760px; margin:0 auto; padding:40px 22px 72px; }
+  h1 { font-size:30px; margin:0 0 6px; }
+  .meta { color:var(--muted); font-size:14px; margin:0 0 28px; }
+  h2 { font-size:20px; margin:34px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h3 { font-size:16px; margin:20px 0 6px; }
+  p, li { font-size:15.5px; }
+  ul { padding-left:1.4em; }
+  li { margin:4px 0; }
+  .note { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13.5px; background:var(--card); padding:1px 5px; border-radius:5px; }
+  table { width:100%; border-collapse:collapse; margin:10px 0 4px; font-size:14.5px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--card); }
+  a { color:var(--accent); }
+  footer { margin-top:44px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+<h1>HealthPetal 隐私政策</h1>
+<p class="meta">生效日期：2026年12月15日 &nbsp;·&nbsp; 最后更新：2026年12月15日</p>
+
+<h2>概述</h2>
+<p>HealthPetal（以下简称“本应用”）由王耀（以下简称“我们”）开发和运营。我们深知隐私的重要性，尤其是在处理健康相关数据时。本隐私政策说明本应用如何读取、使用、存储和保护你的信息。</p>
+<div class="note"><strong>核心承诺：</strong>本应用不运营自有服务器；不会将你的原始健康数据上传到我们的服务器，也不出售、出租或将其用于广告；不集成第三方分析、广告或追踪 SDK。健康数据在你的设备上读取并用于计算，仅由健康数据换算出的花园状态保存在你的 iCloud（Apple CloudKit）中，用于同步、备份与好友功能。</div>
+
+<h2>一、我们处理的信息</h2>
+
+<h3>1. 健康数据（在设备本地处理）</h3>
+<p>经你明确授权后，本应用通过 Apple HealthKit 读取以下数据：</p>
+<ul>
+  <li><strong>步数</strong>（<code>stepCount</code>）：换算为植物成长值；</li>
+  <li><strong>运动时间</strong>（<code>appleExerciseTime</code>）：换算为花币；</li>
+  <li><strong>睡眠分析</strong>（<code>sleepAnalysis</code>）：换算为梦想值；</li>
+  <li><strong>心率</strong>、<strong>心率变异性（HRV）</strong>、<strong>静息心率</strong>：判断当前健康状态。</li>
+</ul>
+<p>经你授权后，本应用也会将运动记录写回“健康”App。</p>
+<p>上述健康数据仅在设备上处理，用于实时计算成长值与状态。我们不会把原始健康数据发送到我们的服务器，也不会将其出售、共享给第三方或用于广告。计算得到的汇总信息（例如成长进度、今日运动分钟数、昨晚睡眠时长、花币、梦想值等）会随花园存档保存在你的 iCloud 中（见下一节）。</p>
+
+<h3>2. 花园数据（存储在你的 iCloud / Apple CloudKit）</h3>
+<p>为了在你的 iPhone 与 Apple Watch 之间同步进度，并支持备份与恢复，以下数据保存在 Apple iCloud 的 CloudKit 数据库中：</p>
+<ul>
+  <li>花园进度：当前植物、已养成植物、成长值、花币、梦想值；</li>
+  <li>装饰库存与花园布局（植物与装饰的摆放）；</li>
+  <li>健康数据换算后的今日汇总：今日成长值、今日运动分钟数、昨晚睡眠时长及入睡/起床时间；</li>
+  <li>用于恢复存档的本地账本记录。</li>
+</ul>
+<p>iCloud 服务由 Apple 提供并受 <a href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a> 约束。我们无法查看你私人的设备使用情况；你可以随时在应用内重置或删除花园存档，或退出 iCloud 账号。</p>
+
+<h3>3. 好友与赠送（仅在你使用好友功能时）</h3>
+<p>当你使用好友功能时，本应用会保存：好友码、你设置的显示名称、好友关系、用于展示好友花园的植物与布局记录，以及装饰赠送记录。为了让你和好友互相查看花园、赠送装饰，这些记录保存在 CloudKit 公共数据库中，可能被其他使用本应用的用户通过 CloudKit 读取。请不要在昵称或花园信息中填写敏感个人信息。</p>
+<p>你可以随时在应用内解除好友关系，或更换好友码。</p>
+
+<h3>4. 设备本地信息</h3>
+<p>语言偏好、引导完成状态等设置保存在你的设备本地。删除本应用即可清除本地数据。</p>
+
+<h2>二、我们如何使用信息</h2>
+<p>我们仅将上述信息用于提供本应用的功能：</p>
+<ul>
+  <li>将步数、运动与睡眠换算为成长值、花币与梦想值；</li>
+  <li>根据心率、HRV 与睡眠判断健康状态；</li>
+  <li>在 Apple Watch 表盘、iPhone 小组件与 3D 花园中展示进度；</li>
+  <li>通过 iCloud 在你的设备间同步与备份、恢复花园存档；</li>
+  <li>在好友之间展示花园并赠送装饰。</li>
+</ul>
+<p><strong>我们不会：</strong>将数据用于广告或营销；出售或出租你的数据；与第三方共享你的健康数据；将健康数据用于研究或任何与本应用功能无关的用途。</p>
+
+<h2>三、第三方服务</h2>
+<p>本应用仅使用 Apple 原生服务，不集成第三方 SDK：</p>
+<table>
+  <thead><tr><th>服务</th><th>用途</th><th>隐私说明</th></tr></thead>
+  <tbody>
+    <tr><td>HealthKit</td><td>读取健康数据、写回运动记录</td><td><a href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a></td></tr>
+    <tr><td>iCloud / CloudKit</td><td>同步、备份、好友与赠送</td><td><a href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a></td></tr>
+    <tr><td>WatchConnectivity</td><td>iPhone 与 Apple Watch 通信</td><td><a href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a></td></tr>
+    <tr><td>WidgetKit</td><td>桌面与表盘小组件</td><td><a href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a></td></tr>
+  </tbody>
+</table>
+<p><strong>我们不使用：</strong>第三方分析服务、第三方广告服务、第三方数据收集服务或社交媒体 SDK。</p>
+
+<h2>四、数据存储与安全</h2>
+<ul>
+  <li><strong>健康数据：</strong>仅在设备本地处理，由 iOS / watchOS 系统级保护，需要你的明确授权。</li>
+  <li><strong>iCloud 数据：</strong>由 Apple 提供传输与存储加密。</li>
+  <li><strong>无自有服务器：</strong>本应用没有后端服务器，也不会有第三方接收你的数据。</li>
+  <li><strong>权限控制：</strong>你可以随时在 iPhone「设置 → 隐私与安全性 → 健康」中查看或关闭本应用的健康数据权限。</li>
+</ul>
+
+<h2>五、你的权利</h2>
+<ul>
+  <li>随时查看、修改或撤回 HealthKit 授权；</li>
+  <li>在应用内重置或删除本地与云端的植物、花园、好友等数据；</li>
+  <li>在 iPhone 设置中管理 iCloud 数据，或删除本应用以清除本地数据；</li>
+  <li>解除好友关系、更换好友码，停止向好友展示花园。</li>
+</ul>
+<p>撤回权限可能影响部分功能（例如关闭步数权限后植物将无法继续成长）。</p>
+
+<h2>六、未成年人保护</h2>
+<p>本应用适合所有年龄段用户使用。我们不会主动收集未成年人的个人信息。未满 13 周岁的用户使用 HealthKit 相关功能应获得家长同意。</p>
+
+<h2>七、隐私政策更新</h2>
+<p>我们可能会根据功能变化或法律要求更新本隐私政策。更新后我们会修改本页面顶部的“最后更新”日期；重大变更会在应用内或本页面予以提示。继续使用本应用即表示你接受更新后的政策。</p>
+
+<h2>八、联系我们</h2>
+<p>如果你对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
+<ul>
+  <li><strong>邮箱：</strong><a href="mailto:ahwyao@sina.com">ahwyao@sina.com</a></li>
+  <li><strong>邮件主题：</strong><code>[隐私政策] 你的问题</code></li>
+  <li>我们通常会在 48 小时内回复。</li>
+</ul>
+
+<h2>附录：HealthKit 数据使用说明</h2>
+<table>
+  <thead><tr><th>数据类型</th><th>标识符</th><th>用途</th></tr></thead>
+  <tbody>
+    <tr><td>步数</td><td><code>HKQuantityTypeIdentifierStepCount</code></td><td>计算植物成长值</td></tr>
+    <tr><td>运动时间</td><td><code>HKQuantityTypeIdentifierAppleExerciseTime</code></td><td>计算花币</td></tr>
+    <tr><td>心率</td><td><code>HKQuantityTypeIdentifierHeartRate</code></td><td>判断健康状态</td></tr>
+    <tr><td>心率变异性</td><td><code>HKQuantityTypeIdentifierHeartRateVariabilitySDNN</code></td><td>判断健康状态</td></tr>
+    <tr><td>静息心率</td><td><code>HKQuantityTypeIdentifierRestingHeartRate</code></td><td>计算相对心率变化</td></tr>
+    <tr><td>睡眠分析</td><td><code>HKCategoryTypeIdentifierSleepAnalysis</code></td><td>计算梦想值、判断疲劳状态</td></tr>
+    <tr><td>运动记录（写入）</td><td><code>HKWorkoutTypeIdentifier</code></td><td>经你授权后将运动写回“健康”App</td></tr>
+  </tbody>
+</table>
+<p>数据使用限制：仅用于本应用功能；仅在设备本地处理；不用于商业目的；不出售给第三方；不用于广告；不与研究机构共享。</p>
+
+<footer>
+  <p><strong>开发者：</strong>王耀 &nbsp;·&nbsp; <strong>应用名称：</strong>HealthPetal &nbsp;·&nbsp; <strong>版本：</strong>1.0</p>
+  <p>本隐私政策受中华人民共和国法律管辖。</p>
+</footer>
+</main>
+</body>
+</html>
